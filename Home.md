@@ -9,3 +9,6 @@ https://sakura-editor.osdn.jp/
 
 <img width="666" alt="os" src="https://user-images.githubusercontent.com/2929454/41455313-a579eef8-70b7-11e8-8e99-0fddae059ea4.png">
 
+### sakura-editor.github.io アクセスユーザの言語状況 (2018-07-15 時点)
+<img width="635" alt="lang" src="https://user-images.githubusercontent.com/2929454/42728922-13fc554e-8802-11e8-9703-c3722584d283.png">
+
